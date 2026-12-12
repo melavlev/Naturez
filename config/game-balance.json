@@ -1,0 +1,82 @@
+{
+  "version": "2026-12-12",
+  "source": "Naturez – balance sheet (Claude Sheets)",
+  "trustMultipliers": {
+    "selfReport": 0.3,
+    "photoTimeLocation": 0.8,
+    "photoPlantIdConfirmed": 1.0,
+    "peerOrEventCode": 1.0,
+    "treegrowKit": 1.2
+  },
+  "encounter": { "minTrustScore": 0.8, "choices": 3, "budsForGuaranteedAdoption": 3 },
+  "actionTypes": [
+    { "id": "plant_tree", "path": "planting", "nameHe": "נטיעת עץ", "baseXp": 30, "dailyLimit": 3, "resource": "water", "resourceAmount": 3, "greenIndex": "world.livingTrees", "inMvp": true },
+    { "id": "care_tree", "path": "planting", "nameHe": "השקיה או טיפוח של עץ שנטעת", "baseXp": 8, "dailyLimit": 2, "resource": "water", "resourceAmount": 1, "greenIndex": "personal.timeInNature", "inMvp": true },
+    { "id": "recruit_planter", "path": "planting", "nameHe": "נוטע שגייסת נטע עץ", "baseXp": 25, "dailyLimit": 5, "resource": null, "resourceAmount": 0, "greenIndex": "world.peopleJoined", "inMvp": true },
+    { "id": "tree_milestone", "path": "planting", "nameHe": "רגע שיא בחיי עץ", "baseXp": 40, "dailyLimit": 1, "resource": "golden_seed", "resourceAmount": 1, "greenIndex": "world.livingTrees", "inMvp": true },
+    { "id": "extreme_planting", "path": "planting", "nameHe": "נטיעה במקום חריג", "baseXp": 60, "dailyLimit": 1, "resource": "golden_seed", "resourceAmount": 1, "greenIndex": "world.livingTrees", "inMvp": false },
+    { "id": "forage_food", "path": "foraging", "nameHe": "ליקוט לאוכל", "baseXp": 10, "dailyLimit": 2, "resource": "wild_plants", "resourceAmount": 2, "greenIndex": "personal.foodFromNature", "inMvp": true },
+    { "id": "make_remedy", "path": "foraging", "nameHe": "הכנת תכשיר או תרופת סבתא", "baseXp": 15, "dailyLimit": 1, "resource": "wild_plants", "resourceAmount": 1, "greenIndex": "personal.homeRemedies", "inMvp": true, "photosRequired": 2 },
+    { "id": "swap_product", "path": "foraging", "nameHe": "מוצר מהסופר שהוחלף", "baseXp": 12, "dailyLimit": 2, "resource": null, "resourceAmount": 0, "greenIndex": "personal.homeRemedies", "inMvp": true },
+    { "id": "seeds", "path": "foraging", "nameHe": "איסוף או החלפת זרעים", "baseXp": 10, "dailyLimit": 2, "resource": "seeds", "resourceAmount": 2, "greenIndex": "world.biodiversity", "inMvp": true },
+    { "id": "sow_plant", "path": "gardening", "nameHe": "זריעה או שתילה בגינה", "baseXp": 10, "dailyLimit": 3, "resource": "water", "resourceAmount": 1, "greenIndex": "world.biodiversity", "inMvp": true },
+    { "id": "tend_bed", "path": "gardening", "nameHe": "טיפול בערוגה", "baseXp": 6, "dailyLimit": 2, "resource": "water", "resourceAmount": 1, "greenIndex": "personal.timeInNature", "inMvp": true },
+    { "id": "compost_add", "path": "gardening", "nameHe": "הוספה לקומפוסט", "baseXp": 5, "dailyLimit": 1, "resource": "good_soil", "resourceAmount": 1, "greenIndex": "world.soil", "inMvp": true },
+    { "id": "compost_turn", "path": "gardening", "nameHe": "הפיכת ערימת קומפוסט", "baseXp": 8, "dailyLimit": 1, "resource": "good_soil", "resourceAmount": 2, "greenIndex": "world.soil", "inMvp": true },
+    { "id": "bird_sighting", "path": "birding", "nameHe": "תצפית ציפורים מתועדת", "baseXp": 8, "dailyLimit": 3, "resource": "feathers", "resourceAmount": 1, "greenIndex": "world.biodiversity", "inMvp": false },
+    { "id": "volunteer_day", "path": "volunteering", "nameHe": "יום התנדבות סביבתית", "baseXp": 40, "dailyLimit": 1, "resource": "golden_seed", "resourceAmount": 1, "greenIndex": "world.areasRestored", "inMvp": false }
+  ],
+  "stages": [
+    { "id": "bud", "nameHe": "ניצן", "xp": 0, "statMultiplier": 1.0 },
+    { "id": "sprout", "nameHe": "נבט", "xp": 36, "statMultiplier": 1.25 },
+    { "id": "mature", "nameHe": "בוגר", "xp": 120, "statMultiplier": 1.6, "choosesBranch": true },
+    { "id": "ancient", "nameHe": "עתיק", "xp": 300, "statMultiplier": 2.0, "requires": ["groupAction", "completedVow"] }
+  ],
+  "species": [
+    { "id": "shorshon", "nameHe": "שורשון", "epithetHe": "הנבון", "path": "planting", "affinity": "root", "energy": 58, "power": 10, "resilience": 16, "agility": 6, "accent": "#9BD41F", "inspiredByHe": "אלון התבור", "branches": ["tree_guardian", "wanderer"] },
+    { "id": "haruvit", "nameHe": "חרובית", "epithetHe": "הנדיבה", "path": "planting", "affinity": "root", "energy": 54, "power": 12, "resilience": 13, "agility": 9, "accent": "#F2A65A", "inspiredByHe": "החרוב", "branches": ["forester", "uniter"] },
+    { "id": "hubeizon", "nameHe": "חוביזון", "epithetHe": "המתלהב", "path": "foraging", "affinity": "wild", "energy": 47, "power": 14, "resilience": 10, "agility": 15, "accent": "#D9A3D6", "inspiredByHe": "החלמית", "branches": ["wild_kitchen", "seed_keepers"] },
+    { "id": "olshit", "nameHe": "עולשית", "epithetHe": "הנזירה של הבוקר", "path": "foraging", "affinity": "wild", "energy": 50, "power": 12, "resilience": 12, "agility": 14, "accent": "#7FB2FF", "inspiredByHe": "העולש", "branches": ["grandma_cabinet", "wild_kitchen"], "sleepsBetween": ["13:00", "05:00"] },
+    { "id": "tolaon", "nameHe": "תולעון", "epithetHe": "הזורם", "path": "gardening", "affinity": "earth", "energy": 62, "power": 9, "resilience": 16, "agility": 5, "accent": "#E9C46A", "inspiredByHe": "תולעי הקומפוסט", "branches": ["decomposer", "nourisher"] },
+    { "id": "dvornit", "nameHe": "דבורנית", "epithetHe": "המנהלת", "path": "gardening", "affinity": "flower", "energy": 46, "power": 13, "resilience": 9, "agility": 17, "accent": "#F2C14E", "inspiredByHe": "דבורות הבר הבודדות", "branches": ["pollinator", "orchardist"] }
+  ],
+  "skills": [
+    { "species": "shorshon", "nameHe": "מטר בלוטים", "stage": "bud", "kind": "attack", "power": 40 },
+    { "species": "shorshon", "nameHe": "שורש עמוק", "stage": "sprout", "kind": "defend", "power": 0, "effect": { "resilience": 0.5, "turns": 2 } },
+    { "species": "shorshon", "nameHe": "צל אלון", "stage": "mature", "kind": "heal", "power": 30, "effect": { "healPercent": 30, "target": "selfOrAlly" } },
+    { "species": "shorshon", "nameHe": "שומר היער", "stage": "ancient", "kind": "support", "power": 0, "effect": { "resilience": 0.3, "target": "crew" } },
+    { "species": "haruvit", "nameHe": "תרמיל מתוק", "stage": "bud", "kind": "heal", "power": 25, "effect": { "healPercent": 25, "target": "ally" } },
+    { "species": "haruvit", "nameHe": "גשם תרמילים", "stage": "sprout", "kind": "attack", "power": 35, "effect": { "agility": -0.2 } },
+    { "species": "haruvit", "nameHe": "אכלת משהו?", "stage": "mature", "kind": "support", "power": 0, "effect": { "removeFatigue": true, "target": "crew" } },
+    { "species": "hubeizon", "nameHe": "התפרצות אחרי גשם", "stage": "bud", "kind": "attack", "power": 45 },
+    { "species": "hubeizon", "nameHe": "עלה רחב", "stage": "sprout", "kind": "defend", "power": 0, "effect": { "blockAttacks": 1 } },
+    { "species": "hubeizon", "nameHe": "מרק בר", "stage": "mature", "kind": "heal", "power": 30, "effect": { "healPercent": 30, "target": "crew" } },
+    { "species": "olshit", "nameHe": "פריחת בוקר", "stage": "bud", "kind": "support", "power": 0, "effect": { "agility": 0.4, "onlyBefore": "13:00" } },
+    { "species": "olshit", "nameHe": "חליטה מרגיעה", "stage": "sprout", "kind": "heal", "power": 30, "effect": { "healPercent": 30 } },
+    { "species": "olshit", "nameHe": "נסגרת בצהריים", "stage": "mature", "kind": "defend", "power": 0, "effect": { "immuneTurns": 1 } },
+    { "species": "tolaon", "nameHe": "לאט לאט", "stage": "bud", "kind": "defend", "power": 0, "effect": { "resilience": 0.4, "agility": -0.2 } },
+    { "species": "tolaon", "nameHe": "פירוק", "stage": "sprout", "kind": "attack", "power": 30, "effect": { "targetResilience": -0.15 } },
+    { "species": "tolaon", "nameHe": "הכול מתפרק בסוף", "stage": "mature", "kind": "heal", "power": 40, "effect": { "healPercent": 40, "oncePerBattle": true } },
+    { "species": "dvornit", "nameHe": "עקיצה מתוזמנת", "stage": "bud", "kind": "attack", "power": 40, "effect": { "alwaysFirst": true } },
+    { "species": "dvornit", "nameHe": "ריקוד הכוורת", "stage": "sprout", "kind": "support", "power": 0, "effect": { "power": 0.3, "target": "crew" } },
+    { "species": "dvornit", "nameHe": "ענן אבקה", "stage": "mature", "kind": "disrupt", "power": 0, "effect": { "targetMissChance": 0.35 } }
+  ],
+  "statGrowth": { "powerPerVerifiedActions": 10, "resiliencePerFullCareDays": 5, "agilityPerMultiPathWeeks": 1 },
+  "care": {
+    "satiety": { "decayPerDay": 15, "perResourceUnit": 25, "lowThreshold": 30 },
+    "mood": { "decayPerDay": 10, "perMoment": 10, "momentsPerDay": 3 },
+    "energy": { "perNight": 20, "perDuel": 30 },
+    "fullCareThreshold": 70,
+    "hibernateAfterDays": 7,
+    "wakeValue": 50,
+    "maxNotificationsPerDay": 1
+  },
+  "battle": {
+    "affinity": { "advantage": 1.3, "disadvantage": 0.8, "neutral": 1.0 },
+    "beats": { "root": "earth", "earth": "flower", "flower": "root", "wing": "wild", "wild": "guardian", "guardian": "wing" },
+    "seasonBonus": 1.2,
+    "seasonBoosts": { "winter": ["wild"], "spring": ["flower", "wing"], "summer": ["root"], "autumn": ["earth", "wing"] },
+    "care": { "full": 1.1, "low": 0.9, "normal": 1.0 },
+    "duelsPerDay": 3
+  }
+}
