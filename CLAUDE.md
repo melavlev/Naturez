@@ -46,9 +46,13 @@ Read the spec in `docs/` before building anything. Numbers live in `config/game-
 - Never commit secrets. Read them from environment variables only.
 - `PLANTNET_API_KEY` is already set in Vercel for all environments. Call Pl@ntNet only from
   server code (route handlers / server actions), never from the browser.
-- Supabase keys: `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY` (client) and
-  `SUPABASE_SERVICE_ROLE_KEY` (server only).
-- For local work, use `vercel env pull .env.local`. `.env*` files are git-ignored.
+- Supabase is connected through the Vercel integration. Use `NEXT_PUBLIC_SUPABASE_URL` and
+  `NEXT_PUBLIC_SUPABASE_ANON_KEY` on the client, and `SUPABASE_SERVICE_ROLE_KEY` on the server only.
+  The integration also provides `POSTGRES_URL` and `POSTGRES_URL_NON_POOLING` for migrations.
+- The Supabase variables exist only in the Preview and Production environments, not in Development.
+  For local work, always pull from Preview:
+  `vercel env pull .env.local --environment=preview`.
+  `.env*` files are git-ignored.
 
 ## How to work
 
