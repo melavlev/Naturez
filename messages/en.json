@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "title": "Naturez",
+    "description": "A game of nature spirits that grow from real actions in nature"
+  },
+  "brand": {
+    "poweredBy": "Powered by",
+    "logoAlt": "TreeGrow"
+  },
+  "home": {
+    "kicker": "Coming soon",
+    "title": "The nature spirits are waking up",
+    "body": "Every tree you plant, every leaf you forage and every compost heap wakes a spirit. The game is being built.",
+    "sound": "Rustle..."
+  },
+  "offline": {
+    "title": "You're offline",
+    "body": "The spirits will wait. When you're back online, everything picks up where it left off."
+  },
+  "locale": {
+    "switchTo": "עברית"
+  }
+}
