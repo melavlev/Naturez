@@ -6,10 +6,12 @@ export function ScreenHeader({
   poweredBy,
   logoAlt,
   back,
+  onDark = false,
 }: {
   poweredBy: string;
   logoAlt: string;
   back?: { href: string; label: string };
+  onDark?: boolean;
 }) {
   return (
     <header className="flex items-center justify-between gap-2">
@@ -23,7 +25,7 @@ export function ScreenHeader({
       ) : (
         <span className="font-display text-2xl">Naturez</span>
       )}
-      <PoweredByTreeGrow poweredBy={poweredBy} logoAlt={logoAlt} />
+      <PoweredByTreeGrow poweredBy={poweredBy} logoAlt={logoAlt} onDark={onDark} />
     </header>
   );
 }

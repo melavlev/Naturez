@@ -1,8 +1,9 @@
 import Link from "next/link";
 import { Panel } from "@/components/Panel";
 import { ScreenHeader } from "@/components/ScreenHeader";
+import { ShareButton } from "@/components/ShareButton";
 import { requirePlayer } from "@/lib/auth";
-import { speciesById } from "@/lib/game/config";
+import { speciesById, type StageId } from "@/lib/game/config";
 import { fill } from "@/lib/format";
 import { createClient } from "@/lib/supabase/server";
 import { getDictionary, getLocale } from "../../../dictionaries";
@@ -13,6 +14,7 @@ export const instant = false;
 type Details = {
   level?: "treegrowKit" | "photoPlantIdConfirmed" | "photoTimeLocation" | "selfReport";
   xp_target?: "active" | "pool" | "none";
+  evolved_to?: StageId | null;
   resource?: string | null;
   resource_amount?: number;
 };
@@ -67,6 +69,17 @@ export default async function ActionResult({ params }: PageProps<"/[lang]/act/re
         <p className="mt-3 text-lg font-bold">{(t.levels as Record<string, string>)[levelKey]}</p>
       </Panel>
 
+      {details.evolved_to && spiritName ? (
+        <Panel tone className="p-5 text-center">
+          <p aria-hidden="true" className="-rotate-3 font-sfx text-6xl font-bold leading-none">
+            {t.evolvedSfx}
+          </p>
+          <p className="mt-2 font-display text-2xl">
+            {fill(t.evolved, { name: spiritName, stage: (dict.spirit.stages as Record<string, string>)[details.evolved_to] })}
+          </p>
+        </Panel>
+      ) : null}
+
       {hitLimit ? <p className="border-[2.5px] border-ink bg-card p-3">{t.limit}</p> : null}
 
       {details.resource && (details.resource_amount ?? 0) > 0 ? (
@@ -105,6 +118,17 @@ export default async function ActionResult({ params }: PageProps<"/[lang]/act/re
         >
           {t.encounter}
         </Link>
+      ) : null}
+
+      {action.status === "verified" ? (
+        <ShareButton
+          label={dict.share.button}
+          copiedLabel={dict.share.copied}
+          url="https://naturez.vercel.app"
+          text={fill(dict.share.text, {
+            what: fill(dict.share.what, { action: (dict.actionNames as Record<string, string>)[action.action_type_id] ?? "" }),
+          })}
+        />
       ) : null}
 
       <div className="mt-auto flex items-center justify-between gap-3">

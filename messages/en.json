@@ -60,7 +60,20 @@
     "noSpirit": "No spirit yet.",
     "noSpiritBody": "One real action in nature, and something will start moving between the leaves.",
     "signOut": "Sign out",
-    "act": "Action in nature"
+    "act": "Action in nature",
+    "yourSpirits": "Your spirits",
+    "hidden": "Not found yet",
+    "toNext": "{xp} XP to {stage}",
+    "pool": "{xp} XP is waiting for your next {path} spirit.",
+    "green": "Your green",
+    "greenPersonal": "Actions in nature",
+    "greenWorld": "Trees you planted",
+    "season": {
+      "winter": "Winter season",
+      "spring": "Spring season",
+      "summer": "Summer season",
+      "autumn": "Autumn season"
+    }
   },
   "paths": {
     "planting": "Planting",
@@ -140,6 +153,84 @@
     "encounter": "Something is moving between the leaves…",
     "home": "To the garden",
     "another": "Another action",
-    "notFound": "We couldn't find this action."
+    "notFound": "We couldn't find this action.",
+    "evolved": "{name} grew into a {stage}!",
+    "evolvedSfx": "WHOOSH!"
+  },
+  "encounter": {
+    "panel1": "Something is moving between the leaves…",
+    "panel2": "Two eyes open in the dark.",
+    "skip": "Skip",
+    "next": "Next",
+    "question": "Where did this spirit come from?",
+    "questionHelp": "Pick the plant or creature it was born from.",
+    "adopted": "{name} joined you!",
+    "adoptedBody": "From now on, every {path} action helps it grow.",
+    "bud": "You kept a bud",
+    "budBody": "The spirit slipped back into the leaves, but left a bud. With {n} buds, your next adoption is certain.",
+    "budCount": "Buds: {n} of {max}",
+    "guaranteed": "You have enough buds. This time the spirit stays.",
+    "toSpirit": "To {name}'s page",
+    "toGarden": "To the garden",
+    "gone": "This encounter is over."
+  },
+  "spirit": {
+    "stages": {
+      "bud": "Bud",
+      "sprout": "Sprout",
+      "mature": "Mature",
+      "ancient": "Ancient"
+    },
+    "toNext": "{xp} XP to {stage}",
+    "maxStage": "Highest stage for now",
+    "tabs": {
+      "state": "Status",
+      "care": "Care",
+      "skills": "Skills"
+    },
+    "stats": {
+      "energy": "Energy",
+      "power": "Power",
+      "resilience": "Resilience",
+      "agility": "Agility"
+    },
+    "meters": {
+      "satiety": "Fullness",
+      "mood": "Mood",
+      "energy": "Energy"
+    },
+    "careLevels": {
+      "full": "Full care",
+      "normal": "Normal care",
+      "low": "Low care"
+    },
+    "feed": "Feed with {resource}",
+    "noFood": "No food for this spirit right now. An action on its path will bring some.",
+    "pet": "Pet",
+    "play": "Play",
+    "talk": "Tell it about your day",
+    "momentsLeft": "Moments left today: {n}",
+    "asleepClock": "{name} is closed now. You can feed, not play.",
+    "hibernating": "{name} fell into a winter sleep.",
+    "hibernatingBody": "One action in the field will wake it.",
+    "skillLocked": "Opens at {stage}",
+    "kinds": {
+      "attack": "Attack",
+      "defend": "Defend",
+      "heal": "Heal",
+      "support": "Support",
+      "disrupt": "Disrupt"
+    },
+    "active": "Active spirit",
+    "makeActive": "Make active",
+    "notFound": "We couldn't find this spirit.",
+    "back": "To the garden",
+    "stock": "in stock"
+  },
+  "share": {
+    "button": "Share",
+    "text": "{what} with #Naturez. Come play with me:",
+    "copied": "Link copied",
+    "what": "Today I did this: {action}"
   }
 }

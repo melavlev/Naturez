@@ -2,7 +2,7 @@ import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
 import { hasSupabaseEnv, supabasePublicKey, supabaseUrl } from "./env";
 
-const PLAYER_SECTIONS = new Set(["garden", "welcome", "act", "spirit", "spirits", "trees", "settings"]);
+const PLAYER_SECTIONS = new Set(["garden", "welcome", "act", "encounter", "spirit", "spirits", "trees", "settings"]);
 
 /** Refreshes the player's auth cookies on every request. */
 export async function updateSession(request: NextRequest) {

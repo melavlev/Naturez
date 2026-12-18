@@ -1,0 +1,59 @@
+{
+  "note": "Voice and story of each spirit, from the bestiary. Original characters.",
+  "spirits": {
+    "shorshon": {
+      "nameEn": "Shorshon",
+      "epithetEn": "the Wise",
+      "originHe": "רוח האלון",
+      "originEn": "Spirit of the oak",
+      "inspiredByEn": "Mount Tabor oak",
+      "lineHe": "אני לא ממהר. גם היער לא מיהר.",
+      "lineEn": "I'm in no hurry. Neither was the forest."
+    },
+    "haruvit": {
+      "nameEn": "Haruvit",
+      "epithetEn": "the Generous",
+      "originHe": "רוח החרוב",
+      "originEn": "Spirit of the carob",
+      "inspiredByEn": "Carob",
+      "lineHe": "אכלת משהו היום? קח, יש לי עוד.",
+      "lineEn": "Have you eaten today? Here, I have more."
+    },
+    "hubeizon": {
+      "nameEn": "Hubeizon",
+      "epithetEn": "the Excited",
+      "originHe": "רוח החלמית",
+      "originEn": "Spirit of the mallow",
+      "inspiredByEn": "Mallow",
+      "lineHe": "ירד גשם! ירד גשם! אמרתי לכם שירד!",
+      "lineEn": "It rained! It rained! I told you it would!"
+    },
+    "olshit": {
+      "nameEn": "Olshit",
+      "epithetEn": "the Morning Nun",
+      "originHe": "רוח העולש",
+      "originEn": "Spirit of the chicory",
+      "inspiredByEn": "Chicory",
+      "lineHe": "עד הצהריים אני כאן. אחר כך, רק השמש יודעת.",
+      "lineEn": "I'm here until noon. After that, only the sun knows."
+    },
+    "tolaon": {
+      "nameEn": "Tolaon",
+      "epithetEn": "the Easygoing",
+      "originHe": "רוח הקומפוסט",
+      "originEn": "Spirit of the compost",
+      "inspiredByEn": "Compost worms",
+      "lineHe": "אחי, הכול מתפרק בסוף. וזה בעצם הדבר הכי יפה.",
+      "lineEn": "Bro, everything breaks down in the end. And that's actually the most beautiful thing."
+    },
+    "dvornit": {
+      "nameEn": "Dvornit",
+      "epithetEn": "the Manager",
+      "originHe": "רוח דבורת הבר",
+      "originEn": "Spirit of the wild bee",
+      "inspiredByEn": "Solitary wild bees",
+      "lineHe": "יש לי שלושים פרחים לבקר לפני ארבע. מי בא?",
+      "lineEn": "I have thirty flowers to visit before four. Who's coming?"
+    }
+  }
+}

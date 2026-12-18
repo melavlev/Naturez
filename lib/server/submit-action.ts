@@ -5,7 +5,7 @@ import { actionTypeById, speciesById } from "@/lib/game/config";
 import { NEEDS_TREE, PLANT_ID_ACTIONS, isPlayable, treeByHebrewName, treeById } from "@/lib/game/catalog";
 import { startOfLocalDay } from "@/lib/game/day";
 import { earnsEncounter, pickEncounterSpecies } from "@/lib/game/encounter";
-import { stageForXp } from "@/lib/game/stages";
+import { evolvesBetween, stageForXp } from "@/lib/game/stages";
 import { isDuplicateHash, matchPlant, scoreAction, type PlantCheck } from "@/lib/game/verification";
 import { rewardForAction } from "@/lib/game/xp";
 import { createAdminClient } from "@/lib/supabase/admin";
@@ -139,6 +139,9 @@ export async function submitAction(playerId: string, input: SubmitInput): Promis
     activeSpiritPath: activeSpecies?.path ?? null,
   });
 
+  const evolvedTo =
+    active && reward.xpTarget === "active" ? (evolvesBetween(active.xp, active.xp + reward.xp)?.id ?? null) : null;
+
   const actionId = randomUUID();
   const { error: actionError } = await admin.from("actions").insert({
     id: actionId,
@@ -149,7 +152,7 @@ export async function submitAction(playerId: string, input: SubmitInput): Promis
     performed_at: new Date(capturedAt).toISOString(),
     lat,
     lng,
-    details: { level: outcome.level, xp_target: reward.xpTarget, species: reportedName, accuracy_m: finite(input.accuracyM), resource: reward.resource, resource_amount: reward.resourceAmount },
+    details: { level: outcome.level, xp_target: reward.xpTarget, evolved_to: evolvedTo, species: reportedName, accuracy_m: finite(input.accuracyM), resource: reward.resource, resource_amount: reward.resourceAmount },
     trust_score: outcome.score,
     status: outcome.status,
     xp_awarded: reward.xp,
