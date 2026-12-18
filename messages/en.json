@@ -11,7 +11,9 @@
     "kicker": "Coming soon",
     "title": "The nature spirits are waking up",
     "body": "Every tree you plant, every leaf you forage and every compost heap wakes a spirit. The game is being built.",
-    "sound": "Rustle..."
+    "sound": "Rustle...",
+    "start": "Get started",
+    "signedIn": "Already playing?"
   },
   "offline": {
     "title": "You're offline",
@@ -19,5 +21,44 @@
   },
   "locale": {
     "switchTo": "עברית"
+  },
+  "login": {
+    "title": "Sign in",
+    "lead": "We'll email you a sign-in link. No passwords.",
+    "email": "Email",
+    "submit": "Send link",
+    "sent": "Link sent. Open the email on this phone and tap it.",
+    "resend": "Send again",
+    "errorEmail": "That email doesn't look right.",
+    "errorSend": "We couldn't send it right now. Try again in a minute.",
+    "errorLink": "That link expired or was already used. Ask for a new one.",
+    "privacy": "Signing in means you accept the privacy policy. Location is read only at the moment of an action, never in the background."
+  },
+  "welcome": {
+    "panel1": "Spirits hide in nature.",
+    "panel2": "They only show themselves to people who do something real for them.",
+    "panel3": "Choose your first path.",
+    "next": "Next",
+    "skip": "Skip",
+    "birthYear": "Year of birth",
+    "birthYearHelp": "For safety. Never shown to anyone.",
+    "pathTitle": "First path",
+    "paths": {
+      "planting": "Planting",
+      "foraging": "Foraging",
+      "gardening": "Gardening"
+    },
+    "finish": "Let's go",
+    "errorYear": "Please enter a valid year of birth.",
+    "under16": "The pilot is open from age 16 for now. We'd love to see you when we open with parental consent."
+  },
+  "garden": {
+    "morning": "Good morning",
+    "noon": "Good afternoon",
+    "evening": "Good evening",
+    "night": "Good night",
+    "noSpirit": "No spirit yet.",
+    "noSpiritBody": "One real action in nature, and something will start moving between the leaves.",
+    "signOut": "Sign out"
   }
 }

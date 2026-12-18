@@ -1,10 +1,16 @@
 import Link from "next/link";
+import { redirect } from "next/navigation";
+import { getProfile } from "@/lib/auth";
 import { Panel } from "@/components/Panel";
 import { PoweredByTreeGrow } from "@/components/PoweredByTreeGrow";
 import { getDictionary, getLocale } from "./dictionaries";
 
+/** Depends on who is signed in, so it renders per request. */
+export const instant = false;
+
 export default async function Home() {
-  const [dict, locale] = await Promise.all([getDictionary(), getLocale()]);
+  const [dict, locale, profile] = await Promise.all([getDictionary(), getLocale(), getProfile()]);
+  if (profile) redirect(`/${locale}/${profile.onboarded_at ? "garden" : "welcome"}`);
   const other = locale === "he" ? "en" : "he";
 
   return (
@@ -29,7 +35,13 @@ export default async function Home() {
         <p className="text-lg leading-relaxed">{dict.home.body}</p>
       </Panel>
 
-      <div className="mt-auto flex items-center justify-end gap-3">
+      <div className="mt-auto flex items-center justify-between gap-3">
+        <Link
+          href={`/${locale}/login`}
+          className="inline-flex min-h-12 items-center bg-ink px-6 font-display text-xl text-paper shadow-[4px_4px_0_0_var(--color-spirit-shorshon)]"
+        >
+          {dict.home.start}
+        </Link>
         <Link href={`/${other}`} className="min-h-11 content-center px-2 font-bold underline">
           {dict.locale.switchTo}
         </Link>
