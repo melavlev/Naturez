@@ -1,0 +1,27 @@
+{
+  "note": "Trees commonly planted in Israel, for the species picker. genus must match Pl@ntNet's scientific names.",
+  "trees": [
+    { "id": "quercus-ithaburensis", "he": "אלון התבור", "en": "Mount Tabor oak", "genus": "Quercus" },
+    { "id": "quercus-calliprinos", "he": "אלון מצוי", "en": "Palestine oak", "genus": "Quercus" },
+    { "id": "ceratonia-siliqua", "he": "חרוב מצוי", "en": "Carob", "genus": "Ceratonia" },
+    { "id": "pistacia-palaestina", "he": "אלה ארץ-ישראלית", "en": "Palestine terebinth", "genus": "Pistacia" },
+    { "id": "pistacia-lentiscus", "he": "אלת המסטיק", "en": "Mastic tree", "genus": "Pistacia" },
+    { "id": "pistacia-atlantica", "he": "אלה אטלנטית", "en": "Atlantic pistachio", "genus": "Pistacia" },
+    { "id": "olea-europaea", "he": "זית אירופי", "en": "Olive", "genus": "Olea" },
+    { "id": "ficus-carica", "he": "תאנה", "en": "Fig", "genus": "Ficus" },
+    { "id": "ficus-sycomorus", "he": "שקמה", "en": "Sycamore fig", "genus": "Ficus" },
+    { "id": "punica-granatum", "he": "רימון", "en": "Pomegranate", "genus": "Punica" },
+    { "id": "prunus-dulcis", "he": "שקד מצוי", "en": "Almond", "genus": "Prunus" },
+    { "id": "ziziphus-spina-christi", "he": "שיזף מצוי", "en": "Christ's thorn jujube", "genus": "Ziziphus" },
+    { "id": "tamarix", "he": "אשל", "en": "Tamarisk", "genus": "Tamarix" },
+    { "id": "vachellia-tortilis", "he": "שיטה סלילנית", "en": "Umbrella thorn acacia", "genus": "Vachellia" },
+    { "id": "platanus-orientalis", "he": "דולב מזרחי", "en": "Oriental plane", "genus": "Platanus" },
+    { "id": "salix-acmophylla", "he": "ערבה מחודדת", "en": "Willow", "genus": "Salix" },
+    { "id": "myrtus-communis", "he": "הדס מצוי", "en": "Myrtle", "genus": "Myrtus" },
+    { "id": "laurus-nobilis", "he": "ער אציל", "en": "Bay laurel", "genus": "Laurus" },
+    { "id": "styrax-officinalis", "he": "לבנה רפואית", "en": "Storax", "genus": "Styrax" },
+    { "id": "crataegus-aronia", "he": "עוזרר קוצני", "en": "Azarole hawthorn", "genus": "Crataegus" },
+    { "id": "morus", "he": "תות", "en": "Mulberry", "genus": "Morus" },
+    { "id": "citrus", "he": "הדר (לימון, תפוז)", "en": "Citrus", "genus": "Citrus" }
+  ]
+}

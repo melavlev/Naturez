@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Panel } from "@/components/Panel";
 import { PoweredByTreeGrow } from "@/components/PoweredByTreeGrow";
 import { requirePlayer } from "@/lib/auth";
@@ -40,6 +41,13 @@ export default async function Garden() {
         <p className="font-display text-2xl">{t.noSpirit}</p>
         <p className="mt-2 text-lg">{t.noSpiritBody}</p>
       </Panel>
+
+      <Link
+        href={`/${locale}/act`}
+        className="flex min-h-14 items-center justify-center bg-ink px-5 font-display text-xl text-paper shadow-[4px_4px_0_0_var(--color-spirit-shorshon)]"
+      >
+        + {t.act}
+      </Link>
 
       <form action={signOut} className="mt-auto">
         <input type="hidden" name="lang" value={locale} />

@@ -59,6 +59,87 @@
     "night": "Good night",
     "noSpirit": "No spirit yet.",
     "noSpiritBody": "One real action in nature, and something will start moving between the leaves.",
-    "signOut": "Sign out"
+    "signOut": "Sign out",
+    "act": "Action in nature"
+  },
+  "paths": {
+    "planting": "Planting",
+    "foraging": "Foraging",
+    "gardening": "Gardening",
+    "birding": "Birding",
+    "volunteering": "Volunteering"
+  },
+  "actionNames": {
+    "plant_tree": "Plant a tree",
+    "care_tree": "Water or tend a tree you planted",
+    "sow_plant": "Sow or plant in the garden",
+    "tend_bed": "Tend a garden bed",
+    "compost_add": "Add to the compost",
+    "compost_turn": "Turn the compost heap"
+  },
+  "actionHelp": {
+    "plant_tree": "Photograph the sapling and the soil around it.",
+    "care_tree": "Photograph the tree after watering or tending it.",
+    "sow_plant": "Photograph what you sowed or planted.",
+    "tend_bed": "Photograph the bed after tending it.",
+    "compost_add": "Photograph what you added to the heap.",
+    "compost_turn": "Photograph the heap after turning it."
+  },
+  "act": {
+    "title": "What did you do in nature?",
+    "xp": "{xp} XP",
+    "tomorrow": "Tomorrow",
+    "soon": "Soon",
+    "soonBody": "Foraging and remedies open after an expert reviews the list of safe plants.",
+    "back": "Back",
+    "takePhoto": "Take photo",
+    "retake": "Retake",
+    "locating": "Finding location...",
+    "located": "Location captured, accurate to {m} m",
+    "noLocation": "Without location the action is still saved, with lower trust.",
+    "locationWhy": "Location is read only now, for this photo.",
+    "treeSpecies": "Which tree did you plant?",
+    "otherTree": "Another tree",
+    "otherTreeName": "Tree name",
+    "plantName": "What did you sow or plant?",
+    "whichTree": "Which tree did you tend?",
+    "noTrees": "No trees yet. Your first planting will create one.",
+    "submit": "Send to the spirits",
+    "listening": "The spirits are listening...",
+    "errors": {
+      "type": "This action isn't available right now.",
+      "photo": "We couldn't read the photo. Try taking it again.",
+      "tree": "Pick the tree you tended.",
+      "server": "Something went wrong on our side. Try again in a moment."
+    }
+  },
+  "result": {
+    "xpEarned": "+{xp} XP",
+    "noXp": "Action recorded",
+    "limit": "You reached today's limit for this action, so it was recorded without XP. It resets tomorrow.",
+    "levels": {
+      "treegrowKit": "Verified with a TreeGrow kit",
+      "photoPlantIdConfirmed": "Verified with plant identification",
+      "photoTimeLocation": "Verified with photo, time and place",
+      "selfReport": "Recorded",
+      "review": "Sent to a community mentor. Sometimes a photo just isn't enough."
+    },
+    "resources": "You got",
+    "resourceNames": {
+      "water": "water",
+      "good_soil": "good soil",
+      "seeds": "seeds",
+      "wild_plants": "wild plants",
+      "golden_seed": "golden seed",
+      "feathers": "feathers"
+    },
+    "toPool": "The XP waits for the next spirit of this path.",
+    "toSpirit": "The XP went to {name}.",
+    "plantnetSaw": "Pl@ntNet saw:",
+    "plantnetCredit": "Plant identification by Pl@ntNet",
+    "encounter": "Something is moving between the leaves…",
+    "home": "To the garden",
+    "another": "Another action",
+    "notFound": "We couldn't find this action."
   }
 }
